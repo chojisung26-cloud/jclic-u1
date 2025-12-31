@@ -1,0 +1,34 @@
+{
+  "title": "Curso A-FOOD",
+  "author": "Sofia Barajas (Alumna)",
+  "date": "31/12/25",
+  "description": {
+    "es": "Actividades relacionadas con la comida asiatica"
+  },
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "curso_a-food.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 2,
+  "mediaFiles": 7,
+  "totalSize": 172094,
+  "files": [
+    "2020-10-28__3_-resized.jpg",
+    "curso_a-food.jclic",
+    "curso_a-food.jclic.js",
+    "favicon.ico",
+    "haikyuu.jpg",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json"
+  ]
+}
